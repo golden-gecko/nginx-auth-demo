@@ -1,3 +1,4 @@
-.vscode
+.idea/
+.vscode/
 *.bz2
 *.pbf

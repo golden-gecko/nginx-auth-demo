@@ -1,1 +1,1 @@
-FROM overv/openstreetmap-tile-server:2.3.0
+FROM overv/openstreetmap-tile-server:latest
